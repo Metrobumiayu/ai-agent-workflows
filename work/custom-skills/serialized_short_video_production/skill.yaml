@@ -1,0 +1,22 @@
+name: serialized_short_video_production
+title: Serialized short video production
+description: Produce a multi episode short video series from an executable storyboard with locked voices, 10 second clips and verified parts.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:98c1eb90
+  - message:assistant-msg-2102f825
+  - message:assistant-msg-24e0d4d1
+  - message:assistant-msg-451eb175
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days at least one serialized episode build follows the storyboard, locked voice, speech first and verify rules with no rework for voice descriptions, clip length or dialog in a video prompt, and any daily budget stop resumes from the recorded next clip without rebuilding finished clips. A window with no such build is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: In the 2026-11-27 to 2026-11-28 window another agent could not execute the 100 story storyboard because voices were descriptions not IDs, shots did not equal 10 second clips, dialog was placed in video prompts and 39 figurants were voiceless, with a cast mismatch in 10 stories. The repair used 14 voices locked by real ID, 18 clips of 10 seconds per episode, speech generated separately, dialog preserved verbatim and copy paste commands, and a proof build then surfaced only small gaps. The same format then produced the Kontrak Nikah episode 1 video and ELFi episodes 5 and 6. The same window also showed the daily budget stop at 12 of 18 clips with a 429 do not retry message after 48 clips that day, followed by a clean resume after reset. Skill search found no video production skill, with only generate_podcast, spoken_audio, transcribe_recordings and social_publishing as near matches, so this distinct reusable method is not covered. The 120 terminal tool failures carry no error detail that supports a skill, the single failed cron run was a user only Google login, and the deterministic repeated handoff candidates are policy trigger tuning out of scope for this loop.
+  review_after: 2026-12-28T05:53:56.756814+00:00
+  reviewed_at: 2026-11-28T05:53:56.756814+00:00
+  run_id: sirun_c40005dac7a84779a2ee4ecb09884a63
