@@ -26,9 +26,17 @@
 
 - Fix a speech overrun with ffmpeg atempo instead of cutting words when the speech speed setting does not behave linearly.
 
+- Do not start a speech line with a character name such as Volt or Dash because the speech backend can refuse a request whose first sentence starts with that name.
+
+- When a line must name the character at the start, put a short greeting or sound first and keep the caption and the script line word for word.
+
 - Use the clips native audio for AI video and never dub new speech over it because dubbing makes lips race the voice.
 
 - Keep a photo subject face exactly like the original photo in every AI video made from that photo.
+
+- Use the exact source photo file the user sent for a photo video and never substitute an AI generated photo because the user can tell the face apart at once.
+
+- Check the finished frame against the source photo before you report the video done and rebuild when the face shape or features do not match.
 
 ## Assemble and verify each part
 
@@ -38,7 +46,23 @@
 
 - Report honest caveats with the finished video such as a drifting face, a prop that is not visible or a character shown in the wrong place.
 
+- Verify an upload in the live profile and dashboard and notifications before you report it live because a success toast can appear while the post leaves no trace.
+
+- When a post has no trace a few minutes after the toast, retry the upload in a fresh session and verify it again in the live profile.
+
 - Ask the user whether to upload the finished episode or build the next one first when both are live options and do not upload to a channel the user did not name.
+
+## Handle integrity rejections
+
+- Treat a video integrity rejection as different from a daily budget error because it has no 429 and no do not retry quota message.
+
+- Do not retry or reword a rejected clip in the same run and record the rejected clip numbers before you stop that batch.
+
+- Redesign the rejected character with different distinctive features such as different shoes and accessories and no white gloves while you keep the narrative traits the story needs.
+
+- State the redesign as best effort and not a guarantee because the check runs on each render and some clips can pass with the same design while others fail.
+
+- Change the guest character or switch the episode to a different medium when the same design keeps failing across batches.
 
 ## Stop cleanly on the daily video budget and resume
 
@@ -52,9 +76,9 @@
 
 ## Available connectors
 
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+- Use muse.connector_search to find other connectors and muse.skill_search to find related skills.
 
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.
 
 ## Alternatives for better results
 

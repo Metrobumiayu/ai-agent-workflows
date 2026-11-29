@@ -7,16 +7,19 @@ skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - message:98c1eb90
-  - message:assistant-msg-2102f825
-  - message:assistant-msg-24e0d4d1
-  - message:assistant-msg-451eb175
+  - message:assistant-msg-ca36265f-e6be-e770-865c-b72955032fa0
+  - message:assistant-msg-01811144-955f-55e2-4eea-bfe3e16b3342
+  - message:assistant-msg-49499dae-ccd3-05e2-0ca0-61002cd0348d
+  - message:assistant-msg-b68d254a-10bc-e88f-526e-0f318fa8727a
+  - message:assistant-msg-fe58e6b7-28a8-ad33-6109-c32878ea9ea5
+  - message:348c8981-d80e-8604-bff1-aa39afb6c61d
+  - message:assistant-msg-f26381c0-6f58-43fa-fccd-c0aaeaea4121
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Within 30 days at least one serialized episode build follows the storyboard, locked voice, speech first and verify rules with no rework for voice descriptions, clip length or dialog in a video prompt, and any daily budget stop resumes from the recorded next clip without rebuilding finished clips. A window with no such build is inconclusive, not a success.
+    success_criterion: 'Within 30 days at least one serialized episode build that hits an integrity rejection, a leading-name speech refusal, or an upload follows the new rules: no same-run retry or reword of a rejected clip, a prefixed leading-name speech line, and a live profile and dashboard upload check before reporting it done. A window with no such build is inconclusive, not a success.'
     window_days: 30
   needs_review: false
-  rationale: In the 2026-11-27 to 2026-11-28 window another agent could not execute the 100 story storyboard because voices were descriptions not IDs, shots did not equal 10 second clips, dialog was placed in video prompts and 39 figurants were voiceless, with a cast mismatch in 10 stories. The repair used 14 voices locked by real ID, 18 clips of 10 seconds per episode, speech generated separately, dialog preserved verbatim and copy paste commands, and a proof build then surfaced only small gaps. The same format then produced the Kontrak Nikah episode 1 video and ELFi episodes 5 and 6. The same window also showed the daily budget stop at 12 of 18 clips with a 429 do not retry message after 48 clips that day, followed by a clean resume after reset. Skill search found no video production skill, with only generate_podcast, spoken_audio, transcribe_recordings and social_publishing as near matches, so this distinct reusable method is not covered. The 120 terminal tool failures carry no error detail that supports a skill, the single failed cron run was a user only Google login, and the deterministic repeated handoff candidates are policy trigger tuning out of scope for this loop.
-  review_after: 2026-12-28T05:53:56.756814+00:00
-  reviewed_at: 2026-11-28T05:53:56.756814+00:00
-  run_id: sirun_c40005dac7a84779a2ee4ecb09884a63
+  rationale: 'The current skill already covers storyboard voice IDs, speech first, native audio, face drift, and daily quota stops, verified by reading its file. It does not cover three failures in the 2026-11-28 to 2026-11-29 window. ELFi episode 8 stopped at 5 of 18 clips when 13 clips were refused by the video integrity check with no 429, likely because Dash resembled a known blue hedgehog, and a 29 Nov resume passed only 3 more clips before the user pivoted to real 3D. The speech backend deterministically refuses a request whose first sentence starts with Volt, fixed by prefixing a greeting while keeping the caption verbatim. A Facebook part 2 upload showed a success toast yet left no trace in profile or dashboard, fixed by a fresh session retry and live verification. A photo video v1 used an AI photo instead of the source photo the user sent, corrected at once by the user. No other proposal is made: the 120 terminal failures carry no error detail supporting a skill, cron runs were healthy, and the makefun and wallet check skills show no new failure evidence.'
+  review_after: 2026-12-29T05:27:40.539418+00:00
+  reviewed_at: 2026-11-29T05:27:40.539418+00:00
+  run_id: sirun_06019d1a291946a0983edcac438dd594
