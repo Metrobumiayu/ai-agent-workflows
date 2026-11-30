@@ -36,13 +36,19 @@
 
 - Use the exact source photo file the user sent for a photo video and never substitute an AI generated photo because the user can tell the face apart at once.
 
+- Use the exact source photo as the first frame for a photo based character and keep the character sheet as a second reference because a character sheet alone lets the generator redraw the face in every clip.
+
 - Check the finished frame against the source photo before you report the video done and rebuild when the face shape or features do not match.
+
+- Check a frame near the middle of every photo based clip against the source photo before you send any clip and rebuild a clip whose face does not match instead of sending a clip you checked only for duration and decode.
 
 ## Assemble and verify each part
 
 - Assemble each part from its 6 clips with ffmpeg and keep the part files separate until all 3 parts verify.
 
 - Check every finished part for duration and decode status before you report it done.
+
+- Open each video link you plan to send and confirm the video plays before you send it because a link with a wrong folder path looks sent while the user sees nothing.
 
 - Report honest caveats with the finished video such as a drifting face, a prop that is not visible or a character shown in the wrong place.
 

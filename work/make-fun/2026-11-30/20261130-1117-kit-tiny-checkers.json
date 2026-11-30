@@ -1,0 +1,228 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "tiny-checkers-01-run-20261201",
+  "phase": "dev",
+  "bundle_sha256": "7da9b59dc718fdb3018c2844223208ec15138d9aa6f9c6567e3c6b5f9d2c5449",
+  "dataset_sha256": null,
+  "harness_version": "harness@f8a952cf7819741b86cf9e7123978a1e70ff8f2f47ad72be1fb88d6693aa46d6 node v26.13.1",
+  "scorer_version": "scorer@7ca463b88229ab4df24e36e851c6eb62b68f1214bc6f8d661e4d98c745a3d4a8 program@c973e284adff2ca91bc10a4bc60027edac5352edb63d5c6fe18c62901e61ac25",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/agent/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "5dfca8ccc2f89f06543334e2ba9d8484c5b9904cb898a591e5152c7c6b790834",
+      "size": 110588
+    },
+    {
+      "path": "cli/known-sdk.json",
+      "sha256": "3fa8398718b7cdc70644bfbca8f909d77c859465df75bf1edaa95c296e971e69",
+      "size": 3661239
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "098468ed445528fd0fd58fdbef2ee38a1f3f070205be60fdb3a7ff0c5dcfae78",
+      "size": 47198040
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "73579240b9f74517ffd41954f796f49d9a2d9e87f419bda12d9a79c0637c019e",
+      "size": 43848
+    },
+    {
+      "path": "gateway/bundle.json",
+      "sha256": "9b4391c7ceceb820321c514bd203720cb9932f8ea05a663c105d1fb9819cbe1c",
+      "size": 6193
+    },
+    {
+      "path": "gateway/gateway.mjs",
+      "sha256": "e5e16d7d2c41b737ed3f2336b05b82aa6b55356a3a200f0a39202a3a9a63d646",
+      "size": 1958523
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "d68767576104be2416fb0c748bea9ece7e6c0a372ffe87b5b8bbdebe8c7bca27",
+      "size": 21827
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "02e6d39590ad10e4c51d1de5054d1bfcd6e21a2cd017073e192c0c6c1d11ba96",
+      "size": 21827
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "a88f2207e9e7ffe8466a8deaa47f242e7c24a8aaeb0de7e75015abca8819a4f1",
+      "size": 3389548
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "da57cf382136c42a6f201a61677b9f6bea68d560b1dee28a14bef76cfa269b60",
+      "size": 85
+    },
+    {
+      "path": "practice/trial-0/input/env/gauntlet.json",
+      "sha256": "2480cca09c1e765dbcde008d44f35a17d144bf5823318d23fa4555fee72c2fb1",
+      "size": 7341
+    },
+    {
+      "path": "practice/trial-0/input/prompt.txt",
+      "sha256": "cd352107ae34e01a1dbedce6f9e18c6dd777ac0d226551e927e3faa0fd5db485",
+      "size": 9739
+    },
+    {
+      "path": "practice/trial-0/reference/gauntlet.json",
+      "sha256": "f34a7fc6a5f4efefa2e761ef3e737e6a29308b8e6020ddbe77633a0f98bfcc93",
+      "size": 7297
+    },
+    {
+      "path": "practice/trial-1/input/env/gauntlet.json",
+      "sha256": "8f46ff17f1b5d3d5df22b0691eb076e26b504d9894b1433df20714d60867dcf9",
+      "size": 7342
+    },
+    {
+      "path": "practice/trial-1/input/prompt.txt",
+      "sha256": "f464570ba81a952cd8f916790f9fede4595f2408aebdfa058c908058cae313c3",
+      "size": 9739
+    },
+    {
+      "path": "practice/trial-1/reference/gauntlet.json",
+      "sha256": "c6ef32d5ab67cac43aac02c2c08d2e3323a0c0c2ce9feefac33f89f9aa89f633",
+      "size": 7298
+    },
+    {
+      "path": "practice/trial-2/input/env/gauntlet.json",
+      "sha256": "8a92eaf2b862d2858d5a0734439b2b7f1914617af1470e833c8a6366e9bfc232",
+      "size": 7342
+    },
+    {
+      "path": "practice/trial-2/input/prompt.txt",
+      "sha256": "7b18803101095f350488f48f9b305209c1c91c4b4608ede967c5b846ee67a4aa",
+      "size": 9739
+    },
+    {
+      "path": "practice/trial-2/reference/gauntlet.json",
+      "sha256": "582a58d78fa9f0217c25aace318c2381a1ae21915500af98877b8e74222ec475",
+      "size": 7298
+    },
+    {
+      "path": "practice/trial-3/input/env/gauntlet.json",
+      "sha256": "bff8b63766fd1f8d5fbb66cd1c5b6003d433ebce3c53bce7449b8f8a69e2345e",
+      "size": 7342
+    },
+    {
+      "path": "practice/trial-3/input/prompt.txt",
+      "sha256": "f464570ba81a952cd8f916790f9fede4595f2408aebdfa058c908058cae313c3",
+      "size": 9739
+    },
+    {
+      "path": "practice/trial-3/reference/gauntlet.json",
+      "sha256": "3bd808d2ab1a091aab8229ad2195997b11e80f0596793981eb98b485b61e2021",
+      "size": 7298
+    },
+    {
+      "path": "practice/trial-4/input/env/gauntlet.json",
+      "sha256": "7c33f3765b39bd2002326d6942ec519bbda3cc88bcf23f03cd3cb006b8695653",
+      "size": 7342
+    },
+    {
+      "path": "practice/trial-4/input/prompt.txt",
+      "sha256": "cd352107ae34e01a1dbedce6f9e18c6dd777ac0d226551e927e3faa0fd5db485",
+      "size": 9739
+    },
+    {
+      "path": "practice/trial-4/reference/gauntlet.json",
+      "sha256": "481bea7e911d4a054f822697f4effbdbdac33cb60ba36b6c06c7691aaadb6120",
+      "size": 7298
+    },
+    {
+      "path": "practice/trial-5/input/env/gauntlet.json",
+      "sha256": "ef369b11976b624603a9bb44ae8ebdcedcf0bc630f563bb0f50207832f5339b8",
+      "size": 7341
+    },
+    {
+      "path": "practice/trial-5/input/prompt.txt",
+      "sha256": "f464570ba81a952cd8f916790f9fede4595f2408aebdfa058c908058cae313c3",
+      "size": 9739
+    },
+    {
+      "path": "practice/trial-5/reference/gauntlet.json",
+      "sha256": "2bfb29cc30c360466002612d7f8becdc26e2132bcd8c8a8edebd4620f2633807",
+      "size": 7297
+    },
+    {
+      "path": "practice/trial-6/input/env/gauntlet.json",
+      "sha256": "6cc29741248a186d4728e3e139b5fc5baaff6af6d8bdab6d559780d16240b18b",
+      "size": 7342
+    },
+    {
+      "path": "practice/trial-6/input/prompt.txt",
+      "sha256": "cd352107ae34e01a1dbedce6f9e18c6dd777ac0d226551e927e3faa0fd5db485",
+      "size": 9739
+    },
+    {
+      "path": "practice/trial-6/reference/gauntlet.json",
+      "sha256": "01880dc38ebb7ecefc95a1e0b24efb63b671ba68d4b6b2471585ed383ae68537",
+      "size": 7298
+    },
+    {
+      "path": "program/env/server.mjs",
+      "sha256": "1e040294300adcdb13b8a13f8dee54d2c407b429d8c4711b88103f14c262b32b",
+      "size": 84473
+    },
+    {
+      "path": "program/generator/calibration.json",
+      "sha256": "ef4111d6eb05d41d0dbf9db0585da45c855c32dd9b921568816147968cb22e8a",
+      "size": 3964186
+    },
+    {
+      "path": "program/generator/draw.mjs",
+      "sha256": "4ca2dd6059d6cd192ad4f9884710660412f2e1bce4037d6a7684dba4e8a01195",
+      "size": 70170
+    },
+    {
+      "path": "program/scorer/score.mjs",
+      "sha256": "51b1f5978773d844f0fa34a4c5311809972b7ee77b9619036fce9b5637ec5031",
+      "size": 62261
+    },
+    {
+      "path": "rules/instance.yaml",
+      "sha256": "83bde8e713c5495f7bf34c369741179820539c66ba32cd4c2fe957186978a115",
+      "size": 3665
+    },
+    {
+      "path": "sdk/makefun-agent.ts",
+      "sha256": "7ebf4b17a8ad1ebfd9850dff68870492ef9424271296de208913c21ae4691e21",
+      "size": 32223
+    },
+    {
+      "path": "sdk/makefun_agent.py",
+      "sha256": "3570a5425144e1d48de7246d524b15ba4bd5dd6e4b29e0eb1fcd81558d02aa26",
+      "size": 29101
+    },
+    {
+      "path": "sdk/test_makefun_agent.py",
+      "sha256": "48799519360df1114ac411ff1f0a05a0fcd0e8e53d75ee39c089fdd9c4fd8a0e",
+      "size": 19541
+    },
+    {
+      "path": "starter/LICENSE",
+      "sha256": "c31b3812c449f571742f26f51db65810331e15ca53b9ee492f739288da6c6d36",
+      "size": 1104
+    },
+    {
+      "path": "starter/README.md",
+      "sha256": "bd2c40a2b6164bda87c0454d916865ea69664e208ec2953593c8e083ec52e93e",
+      "size": 2464
+    },
+    {
+      "path": "starter/main.py",
+      "sha256": "98f9bfadc1018523af077f4f8b14e1b7edee95da64b8ed087f6608018166c158",
+      "size": 3302
+    }
+  ]
+}
