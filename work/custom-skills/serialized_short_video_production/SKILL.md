@@ -50,6 +50,8 @@
 
 - Open each video link you plan to send and confirm the video plays before you send it because a link with a wrong folder path looks sent while the user sees nothing.
 
+- Save a corrected image or file under a new filename and open the exact file before you send it. Confirm the opened file shows the correction because the app can serve a cached copy of the old file under the old name.
+
 - Report honest caveats with the finished video such as a drifting face, a prop that is not visible or a character shown in the wrong place.
 
 - Verify an upload in the live profile and dashboard and notifications before you report it live because a success toast can appear while the post leaves no trace.

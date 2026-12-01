@@ -7,17 +7,14 @@ skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - message:7c11e505-0cc5-48fc-8e47-a00cd61722d4
-  - message:assistant-msg-26685f30-2f94-4d41-bd90-774cfea022a5
-  - message:55fd7bbb-9d37-4cd5-b01c-9b52cfa3c742
-  - message:assistant-msg-5e86712b-319d-4e1b-a175-11c586540890
-  - 11f97113-07d3-4fa2-b412-481de0b1fbd2
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  - sirun_fc8502aef6754c22b8d3f6fa732ab8cc
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Within 30 days at least one photo based video build uses the source photo as the first frame with a per clip frame check before delivery and at least one sent video link is verified playable before sending, with zero repeat face drift corrections on photo based video and zero dead link reports after sending. A window with no such build is inconclusive, not a success.
+    success_criterion: Within 30 days at least one corrected image or file is re-sent under a new filename after the exact file is opened to confirm the correction, with zero repeat user corrections about a re-sent file showing the old version. A window with no such correction is inconclusive, not a success.
     window_days: 30
   needs_review: false
-  rationale: 'The current skill required a finished-frame check against the source photo but not prevention by first frame, and it had no playable-link check. On 2026-11-29 the user reported Syukur faces unlike the photo and inconsistent per clip, the assistant admitted checking only duration and decode before sending, and the 2026-11-30 rebuild using the real photo as first frame plus a per-clip frame check passed 4 of 4. The same day the user reported a sent video link showed nothing because the path missed one folder. Adding first-frame use, per-clip mid-frame check, and playable-link verification addresses both failures directly, while preserving all existing instructions. Other evidence was rejected: browser task owner changed and login failures carry no reusable method, handoff suppression is policy out of scope, only 3 managed skills exist so no consolidation is triggered, and ELFi 3D and Facebook login are settled or device dependent.'
-  review_after: 2026-12-30T05:20:57.469963+00:00
-  reviewed_at: 2026-11-30T05:20:57.469963+00:00
-  run_id: sirun_fc8502aef6754c22b8d3f6fa732ab8cc
+  rationale: 'On 2026-12-01 the user corrected a re-sent ELFi logo three times in a few minutes because the corrected image went out under the same filename and the app served the cached old version, a root cause the assistant itself identified and fixed only by re-sending under a new filename. The alignment synthesis records the durable lesson as verify a file is actually what he will see before sending it, noting the logo saga came from showing him a cached old file twice. The serialized_short_video_production skill, read at revision 4019a97e23fd056d1e0521b31284017400603f03cf011cde8ea42f94f1d5ef33, already verifies video links before sending and uploads after posting, but has no rule for a corrected non-video file, so the same cache failure can recur on the next logo, watermark emblem or image correction. One bullet in its verification section, save under a new filename and open the exact file to confirm the correction, directly prevents the observed failure. Rejected in this audit: the 403 video-generation block is a single ambiguous failure contradicted by episode 18 clips passing the same morning, with the episode 19 build on 2026-12-02 as the decisive test still pending, so no rule is proposed on it yet; the HyperFrames fallback gotchas are recorded in the workspace test notes and depend on that same pending test; the repeated handoff suppressions are policy and cadence questions already rejected as out of scope in prior audits; the make.fun monitor still running after the user stopped make.fun work is an unanswered schedule question, not a skill change; and the episode 13 part 3 post to the wrong Facebook profile was caught by the existing verify-after-upload rule, so no new rule is proposed for it.'
+  review_after: 2026-12-31T05:19:55.389985+00:00
+  reviewed_at: 2026-12-01T05:19:55.389985+00:00
+  run_id: sirun_43631fb8e52442dbac8c0cef76b0378f
