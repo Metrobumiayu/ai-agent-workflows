@@ -82,6 +82,18 @@
 
 - Never state a daily clip quota number because the published number is not known and the count you observed is only that day count.
 
+## Recover a clip that will not download
+
+- When a finished clip does not arrive after generation, download it again from the same project because a second download costs no generation credit.
+
+- Treat a failed download as a transfer failure and not a failed generation because the clip already exists in the project.
+
+- Ask the user to send the finished clip file from the project when a second download also fails and name the project, the card and the clip number so the user can find it at once.
+
+- Do not regenerate a finished clip to fix a download failure because regeneration spends credit and the new file can fail the same transfer.
+
+- Record the clip as finished once the file arrives by download or from the user and continue the build from the next unfinished clip.
+
 ## Available connectors
 
 - Use muse.connector_search to find other connectors and muse.skill_search to find related skills.

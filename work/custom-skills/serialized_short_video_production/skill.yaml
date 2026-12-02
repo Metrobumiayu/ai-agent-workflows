@@ -6,15 +6,17 @@ include_in_prompt: false
 skill_improvement:
   managed: true
   status: active
-  evidence_handles:
-  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
-  - sirun_fc8502aef6754c22b8d3f6fa732ab8cc
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Within 30 days at least one corrected image or file is re-sent under a new filename after the exact file is opened to confirm the correction, with zero repeat user corrections about a re-sent file showing the old version. A window with no such correction is inconclusive, not a success.
+    success_criterion: Within 30 days a failed download is recovered by re-download or by the user sending the file, with zero regenerations of a finished clip to fix a transfer failure. No such failure in the window is inconclusive.
     window_days: 30
+  rationale: 'Episodes 19, 20 and 21 in the 2026-12-01 to 2026-12-02 window repeatedly lost finished Flow clips to download failures while generation had succeeded, and episode 20 part 3 clip 17 was regenerated for 10 credits yet still failed the transfer three more times before the user sent the file. The skill at revision cba5a86e9cab3a98faa9a061308243e0328355b0c0bdc8d43b16dbd3cf30351d has no transfer failure rule, so one new section, re-download first, then ask the user to send the file, and never regenerate a finished clip to fix a transfer, prevents that loss. Rejected: Gas overreach and caption 24 are already in alignment synthesis and memory; the 120 tool failures are diffuse browser failures with no detail; only 3 learned skills are managed, so no consolidation is triggered.'
+  reviewed_at: 2026-12-02T05:33:23.642624+00:00
+  evidence_handles:
+  - message:3312e0ff
+  - message:01ebcb0d
+  - message:657cb194
+  - message:53ddf35d
   needs_review: false
-  rationale: 'On 2026-12-01 the user corrected a re-sent ELFi logo three times in a few minutes because the corrected image went out under the same filename and the app served the cached old version, a root cause the assistant itself identified and fixed only by re-sending under a new filename. The alignment synthesis records the durable lesson as verify a file is actually what he will see before sending it, noting the logo saga came from showing him a cached old file twice. The serialized_short_video_production skill, read at revision 4019a97e23fd056d1e0521b31284017400603f03cf011cde8ea42f94f1d5ef33, already verifies video links before sending and uploads after posting, but has no rule for a corrected non-video file, so the same cache failure can recur on the next logo, watermark emblem or image correction. One bullet in its verification section, save under a new filename and open the exact file to confirm the correction, directly prevents the observed failure. Rejected in this audit: the 403 video-generation block is a single ambiguous failure contradicted by episode 18 clips passing the same morning, with the episode 19 build on 2026-12-02 as the decisive test still pending, so no rule is proposed on it yet; the HyperFrames fallback gotchas are recorded in the workspace test notes and depend on that same pending test; the repeated handoff suppressions are policy and cadence questions already rejected as out of scope in prior audits; the make.fun monitor still running after the user stopped make.fun work is an unanswered schedule question, not a skill change; and the episode 13 part 3 post to the wrong Facebook profile was caught by the existing verify-after-upload rule, so no new rule is proposed for it.'
-  review_after: 2026-12-31T05:19:55.389985+00:00
-  reviewed_at: 2026-12-01T05:19:55.389985+00:00
-  run_id: sirun_43631fb8e52442dbac8c0cef76b0378f
+  review_after: 2027-01-01T05:33:23.642624+00:00
+  run_id: sirun_38ec6fc9eb124be2922b97afa9674dfe
