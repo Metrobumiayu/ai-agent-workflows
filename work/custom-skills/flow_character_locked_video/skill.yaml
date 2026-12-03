@@ -1,0 +1,23 @@
+name: flow_character_locked_video
+title: Generate character-locked video in Google Flow
+description: Generate Google Flow clips that keep approved characters identical across shots, with saved references, name-first prompts and motion checks.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days a Google Flow character generation produces no user correction about character identity (elf naming, wrong saved reference, pointed ears, weathered clothing, or a video crop used as an identity reference) and the saved reference is verified by thumbnail after reload before generation. A window with no such generation is inconclusive, not a success.
+    window_days: 30
+  rationale: 'In the 2026-12-02 to 2026-12-03 window the user corrected Flow character drift several times in one day: name the character and never the kind (12:03Z), never use a video crop as a permanent identity reference with priority saved reference, then sheet, then previous frame for continuity only (13:06Z), the Nara saved reference was the wrong old black shadow elf instead of the blue-grey fur scholar (message:0093b4cc), the assistant falsely claimed it fixed (assistant-msg-525bbf12) and the user screenshot proved the thumbnail still showed the old design (message:82c90b15) until the real fix of clicking the generation card in character history first and then Selesai (assistant-msg-aab2a265), clean cloth never weathered after the user asked why clothing looked damaged, and pointed ears added above hats with the verified fix of writing no pointed ears, small round ears hidden under the hat. The animation direction standard was also locked the same day (message:c76aa210): consistency first, motion QC on movement not still frames, one main action per shot, anticipation to follow-through. I read ~/workspace/custom-skills/serialized_short_video_production/SKILL.md and it records only a generic check of each clip against a character record, with none of the prompt wording, reference priority, saved-reference verification procedure or motion rules. muse.skill_search for Flow and character consistency and muse.connector_search for Google Flow found no Flow skill or connector, so this is a distinct reusable method, not a duplicate. A new skill is proposed rather than updating the serialized skill because that skill is inside its 30-day measurement window for the transfer rule (review_after 2027-01-01) and overwriting its measurement metadata would abandon that measurement. Rejected: retiring the make.fun skill (user stop covers the line but its window runs to 2026-12-23 and no relevant task in a window is inconclusive, not grounds for retirement), the deterministic handoff-suppression candidates (policy and cadence, out of scope, already rejected in prior audits), and the diffuse media.generate_video 403 failures (known built-in video block with no new detail). Only 3 managed learned skills exist, so no consolidation is triggered.'
+  evidence_handles:
+  - message:0093b4cc
+  - message:82c90b15
+  - message:c76aa210
+  - assistant-msg-525bbf12
+  - assistant-msg-aab2a265
+  needs_review: false
+  review_after: 2027-01-02T05:15:19.539639+00:00
+  reviewed_at: 2026-12-03T05:15:19.539639+00:00
+  run_id: sirun_23172df5e9d84e8c8998430ae59572b7
