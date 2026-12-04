@@ -34,6 +34,18 @@
 
 - Reject a generated shot whose defining features changed, reselect the original saved reference and regenerate instead of using the wrong shot as a new reference.
 
+## Check the live credit balance before you quote or build
+
+- Check the live Flow credit balance in Flow before you quote a remaining balance or start a build that spends credits.
+
+- Quote only the balance you just checked and never quote an estimate or a balance from an earlier session as the current balance.
+
+- Work out the cost of the part or episode from the live balance before you build, using 10 credits for each Lite clip, 6 clips for a part and 18 clips for an episode.
+
+- Stop before you generate anything when the live balance is below the cost of the part you planned and tell the user how many credits short you are instead of starting a build you cannot finish.
+
+- Check the balance again after a refresh before you resume a stopped build because only the refreshed live balance is safe to quote.
+
 ## Direct the motion and check movement
 
 - Put character consistency first, smooth animation second, natural acting third, cinematic camera fourth and storytelling fifth when you judge a shot.
