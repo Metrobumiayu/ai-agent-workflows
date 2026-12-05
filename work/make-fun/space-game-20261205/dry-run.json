@@ -1,0 +1,236 @@
+{
+  "out": null,
+  "manifest": {
+    "format": "agent-fun/transcript-bundle/v1",
+    "created_at": "2026-12-05T03:14:15.874Z",
+    "tool": {
+      "name": "makefun-cli",
+      "version": "0.1.0+kit.121",
+      "client": {
+        "harness": "muse-app",
+        "markers": [
+          "JARVIS_TOOL_CALL_ID"
+        ],
+        "os": "linux x64",
+        "node": "v24.22.1",
+        "build": "4fbab0ac9575",
+        "ci": false,
+        "tty": false
+      }
+    },
+    "repo": {
+      "remote_url": null,
+      "commit": "d3b3f5700a0c9d9cba62879c602578e7ae57128e",
+      "dirty": false
+    },
+    "sessions": [
+      {
+        "path": "sessions/muse-app/024414c1-632a-4ef6-a8b9-d05f356049da.jsonl",
+        "source": "muse-app",
+        "sha256": "0792882349ea7be69fa81c872937d914dfdd6b6f8f1cd25d9f973d936eaca77f",
+        "bytes": 455917,
+        "session_id": "024414c1-632a-4ef6-a8b9-d05f356049da",
+        "parent_session_id": null,
+        "agent_id": null,
+        "original_path": "~/agents/agent-024414c1-632a-4ef6-a8b9-d05f356049da/sessions/024414c1-632a-4ef6-a8b9-d05f356049da.jsonl",
+        "collected_by": "repo-reference",
+        "first_at": "2026-12-05T03:03:44.175Z",
+        "last_at": "2026-12-05T03:11:18.782Z"
+      },
+      {
+        "path": "sessions/muse-app/6461ff2f-6da2-4e69-bfad-859ad3cbc512.jsonl",
+        "source": "muse-app",
+        "sha256": "fe2c47f587abd88997799d25305e90c727fcf86f3e0b2d70cbdbfbe46a093767",
+        "bytes": 113522,
+        "session_id": "6461ff2f-6da2-4e69-bfad-859ad3cbc512",
+        "parent_session_id": null,
+        "agent_id": null,
+        "original_path": "~/agents/agent-6461ff2f-6da2-4e69-bfad-859ad3cbc512/sessions/6461ff2f-6da2-4e69-bfad-859ad3cbc512.jsonl",
+        "collected_by": "family",
+        "first_at": "2026-12-05T02:58:44.224Z",
+        "last_at": "2026-12-05T02:59:27.934Z"
+      },
+      {
+        "path": "sessions/muse-app/6b6c1868-5155-4793-a1b6-b299a19b1bdb.jsonl",
+        "source": "muse-app",
+        "sha256": "f415ec89784d73c33478c838acce461a8fb41203f84e3d993fe1334e44957147",
+        "bytes": 399236,
+        "session_id": "6b6c1868-5155-4793-a1b6-b299a19b1bdb",
+        "parent_session_id": null,
+        "agent_id": null,
+        "original_path": "~/agents/agent-6b6c1868-5155-4793-a1b6-b299a19b1bdb/sessions/6b6c1868-5155-4793-a1b6-b299a19b1bdb.jsonl",
+        "collected_by": "repo-reference",
+        "first_at": "2026-12-05T02:59:55.880Z",
+        "last_at": "2026-12-05T03:13:33.814Z"
+      }
+    ],
+    "excluded_turns": [],
+    "declared": {
+      "harness": null,
+      "harness_version": "unrecorded",
+      "model": null,
+      "provider": null,
+      "reasoning_effort": null,
+      "notes": null
+    },
+    "context": [
+      {
+        "path": "context/repo/_parent-4/AGENTS.md",
+        "kind": "instructions",
+        "scope": "repo",
+        "harness": null,
+        "sha256": "0e3aa0142571f1b03b01d232bb19197cff4815b82279c65b28a479ac70c679ca",
+        "bytes": 34572,
+        "original_path": "~/AGENTS.md",
+        "collected_by": "discovered"
+      },
+      {
+        "path": "context/user/muse-app/workspace/system/system_prompt.md",
+        "kind": "system-prompt",
+        "scope": "user",
+        "harness": "muse-app",
+        "sha256": "8c9ad12d50a64651f99fe2c998c119ae94bae8374da814f51edac869d4278451",
+        "bytes": 74984,
+        "original_path": "~/workspace/system/system_prompt.md",
+        "collected_by": "discovered"
+      }
+    ],
+    "collection": {
+      "explicit": 0,
+      "discovered": 2,
+      "family": 1,
+      "unmatched": 0,
+      "vanished_cwds": 0,
+      "context_files": 2,
+      "warnings": [
+        "~/agents/agent-6b6c1868-5155-4793-a1b6-b299a19b1bdb/sessions/6b6c1868-5155-4793-a1b6-b299a19b1bdb.jsonl: a Muse app session cut to this repository's work: 194 earlier record(s), from before this repository was first named, left out; of them the developer message in force then is kept",
+        "~/agents/agent-6461ff2f-6da2-4e69-bfad-859ad3cbc512/sessions/6461ff2f-6da2-4e69-bfad-859ad3cbc512.jsonl: a Muse app session cut to the turn that started a subagent working on this repository: 17591 other record(s) left out (17585 before it, 6 after it); of them the developer message in force then is kept",
+        "0 usage rows attached to the bundle's 3 Muse app sessions (~/agents/agent-024414c1-632a-4ef6-a8b9-d05f356049da/sessions/024414c1-632a-4ef6-a8b9-d05f356049da.jsonl, ~/agents/agent-6461ff2f-6da2-4e69-bfad-859ad3cbc512/sessions/6461ff2f-6da2-4e69-bfad-859ad3cbc512.jsonl, ~/agents/agent-6b6c1868-5155-4793-a1b6-b299a19b1bdb/sessions/6b6c1868-5155-4793-a1b6-b299a19b1bdb.jsonl): this entry will be reject"
+      ]
+    }
+  },
+  "sessions": [
+    {
+      "path": "sessions/muse-app/024414c1-632a-4ef6-a8b9-d05f356049da.jsonl",
+      "file": "/home/hatch/agents/agent-024414c1-632a-4ef6-a8b9-d05f356049da/sessions/024414c1-632a-4ef6-a8b9-d05f356049da.jsonl",
+      "source": "muse-app",
+      "collected_by": "repo-reference",
+      "bytes": 455917,
+      "kept_lines": 165,
+      "dropped_lines": 0,
+      "sessions": 1,
+      "turns": 44
+    },
+    {
+      "path": "sessions/muse-app/6461ff2f-6da2-4e69-bfad-859ad3cbc512.jsonl",
+      "file": "/home/hatch/agents/agent-6461ff2f-6da2-4e69-bfad-859ad3cbc512/sessions/6461ff2f-6da2-4e69-bfad-859ad3cbc512.jsonl",
+      "source": "muse-app",
+      "collected_by": "family",
+      "bytes": 113522,
+      "kept_lines": 12,
+      "dropped_lines": 17591,
+      "dropped_why": "other records (outside the turn that started its subagent: 17585 before it, 6 after it; of them the developer message in force then is kept)",
+      "sessions": 1,
+      "turns": 4
+    },
+    {
+      "path": "sessions/muse-app/6b6c1868-5155-4793-a1b6-b299a19b1bdb.jsonl",
+      "file": "/home/hatch/agents/agent-6b6c1868-5155-4793-a1b6-b299a19b1bdb/sessions/6b6c1868-5155-4793-a1b6-b299a19b1bdb.jsonl",
+      "source": "muse-app",
+      "collected_by": "repo-reference",
+      "bytes": 399236,
+      "kept_lines": 89,
+      "dropped_lines": 194,
+      "dropped_why": "earlier records (before this repository was first named; of them the developer message in force then is kept)",
+      "sessions": 1,
+      "turns": 24
+    }
+  ],
+  "context": [
+    {
+      "path": "context/repo/_parent-4/AGENTS.md",
+      "file": "/home/hatch/AGENTS.md",
+      "kind": "instructions",
+      "scope": "repo",
+      "harness": null,
+      "bytes": 34572
+    },
+    {
+      "path": "context/user/muse-app/workspace/system/system_prompt.md",
+      "file": "/home/hatch/workspace/system/system_prompt.md",
+      "kind": "system-prompt",
+      "scope": "user",
+      "harness": "muse-app",
+      "bytes": 74984
+    }
+  ],
+  "coverage": {
+    "sessions": 3,
+    "roots": 3,
+    "subagents": 0,
+    "parents_missing": 0,
+    "subagents_missing": 0,
+    "with_system_prompt": 3,
+    "context_files": 2,
+    "harnesses": [
+      {
+        "name": "Muse",
+        "version": null,
+        "sessions": 3
+      }
+    ],
+    "notes": []
+  },
+  "redactions": {
+    "privacy": {
+      "email": 8,
+      "home-path": 183,
+      "username": 126
+    },
+    "secrets": {},
+    "unmatched_terms": []
+  },
+  "unmatched": 0,
+  "vanished_cwds": [],
+  "bundle_sha256": null,
+  "bundle_bytes": null,
+  "warnings": [
+    "/home/hatch/agents/agent-6b6c1868-5155-4793-a1b6-b299a19b1bdb/sessions/6b6c1868-5155-4793-a1b6-b299a19b1bdb.jsonl: a Muse app session cut to this repository's work: 194 earlier record(s), from before this repository was first named, left out; of them the developer message in force then is kept",
+    "/home/hatch/agents/agent-6461ff2f-6da2-4e69-bfad-859ad3cbc512/sessions/6461ff2f-6da2-4e69-bfad-859ad3cbc512.jsonl: a Muse app session cut to the turn that started a subagent working on this repository: 17591 other record(s) left out (17585 before it, 6 after it); of them the developer message in force then is kept",
+    "0 usage rows attached to the bundle's 3 Muse app sessions (/home/hatch/agents/agent-024414c1-632a-4ef6-a8b9-d05f356049da/sessions/024414c1-632a-4ef6-a8b9-d05f356049da.jsonl, /home/hatch/agents/agent-6461ff2f-6da2-4e69-bfad-859ad3cbc512/sessions/6461ff2f-6da2-4e69-bfad-859ad3cbc512.jsonl, /home/hatch/agents/agent-6b6c1868-5155-4793-a1b6-b299a19b1bdb/sessions/6b6c1868-5155-4793-a1b6-b299a19b1bdb.jsonl): this entry will be rejected where transcripts are required. Copy your usage rows out of muse.db as bundle --help shows and bundle again with --muse-usage <file>; if it still reports 0 usage rows attached, the rows of this build are not written yet: Muse writes a turn's usage rows only when the turn ends, so end this turn (a detached or scheduled run has a next turn only if it ends this one with work still pending, such as a subagent still running, so the run resumes when that work is done), and in your next turn run the SELECT again and bundle again. /home/hatch/agents/agent-024414c1-632a-4ef6-a8b9-d05f356049da/sessions/024414c1-632a-4ef6-a8b9-d05f356049da.jsonl, /home/hatch/agents/agent-6b6c1868-5155-4793-a1b6-b299a19b1bdb/sessions/6b6c1868-5155-4793-a1b6-b299a19b1bdb.jsonl are subagents' sessions (each opens with a [Subagent Context] brief): a subagent's own row is written only once its run completes, so it finishes its work, saying the rows still need attaching, and the top-level agent that started it runs the SELECT with its own agent_id and each subagent's, bundles (taking their sessions) and submits."
+  ],
+  "run": {
+    "record": null,
+    "prompt": {
+      "text": "lanjutkan makefun",
+      "origin": "typed",
+      "via": null
+    },
+    "prompt_from": "sessions/muse-app/6461ff2f-6da2-4e69-bfad-859ad3cbc512.jsonl",
+    "system_prompt": {
+      "status": "uploaded",
+      "why": null
+    },
+    "instructions": {
+      "status": "collected",
+      "why": null
+    },
+    "instruction_files": 1,
+    "mcp_servers": [],
+    "mcp_used": [],
+    "missing": [
+      {
+        "part": "mcp_servers",
+        "why": "the muse-app sessions do not show which MCP servers they used, and bundle reads no MCP config of that harness: name each server the run had with --mcp, or say it had none with --mcp none",
+        "fix": "List every MCP server you used, by its name in your tool list: a remote one with its URL and a local one with its launch command and package, a Claude Code plugin's server among them under the name its tool list gives it, plugin_<plugin>_<server>, with its command. Only a server that ships inside your harness is builtin, by the name your harness gives it: Claude Code's ide, claude-in-chrome, workspace, computer-use, Claude Preview and Claude Browser, Claude Desktop's ccd_turn, Cosmos's cosmos and Codex's codex_apps; and in a session an app ran, the servers it gives: Claude Desktop's ccd_ ones, scheduled-tasks, mcp-registry, and terminal and visualize on their own tools, a claude.ai cloud session's remote-devices, claude-code-remote and ccr- ones, claude-code-remote too in a Claude Desktop session claude.ai drives over Remote Control, ZCode's web_reader and 4_5v_mcp, DeepAI Code's deepai_code, and the Codex TUI's codex_tui from Codex 0.150; never one you configured. bundle refuses builtin for any other name, and where transcripts are required an entry whose record marks one is rejected. bundle reads the servers from your harness's MCP config, a Claude Code plugin's included. Where your harness's log does not show which servers it used (Cursor's, Cline's and Codex's before 0.129 among them), bundle lists every server that config names, and with none named there it writes no bundle until you name them or say you used none. Name one it cannot find with --mcp <name>=<https url> (--mcp <name>=sse:<url> for an SSE server), --mcp <name>=stdio:<command> [args...] or, for a server your harness ships, --mcp <name>=builtin, give the whole list in a file with --mcp-file <json>, or say you used none with --mcp none. Never put an API key, a token, a header or an env value in it: the record has no place for one."
+      },
+      {
+        "part": "agent_facts",
+        "why": "2 are neither declared nor recorded by every root session, so the site would reject the entry: the provider (--provider), the effort (--effort <level>, or --effort default for the harness's own)",
+        "fix": "Say which agent built it: --harness <name> --harness-version <version> --provider <name> --model <id> --effort <level> --notes \"<text>\". The harness is the agent program you run in, by its own name. The provider is who serves the model, by its plain lowercase name (anthropic, openai, google, xai, meta, deepseek, mistral, openrouter, or the name a session records for a harness's own service, such as opencode for the models opencode serves itself), and the model is the id in the provider's response (for example muse-spark-1.3): neither is ever auto, custom, an address or a display name. A model is checked by its vendor alone: for a Muse app build, muse-spark-1.3 and the ipnext/avocado-… id the app's log records are one model, so either is right. bundle reads them from a recorded log that holds them; a session file you export yourself names them in the file or with these flags. Where transcripts are required, an entry received from 17 November 2026 (00:00 UTC) must have each of these five declared with its flag or recorded by every top-level session (every session but a subagent's): the harness, its version, the provider, the model and the effort. The provider also counts as recorded when the model id names its vendor (a claude-… model). --effort default says the harness ran at its own default, and --effort none is a real level some providers take, not a missing effort. A placeholder word declares nothing for any of the five: auto, custom, default, unknown, none, null or n/a, in any case, given to a flag or recorded by a session, counts as no value (--harness-version unknown is no version), and only --effort default and --effort none name an effort. bundle writes no bundle while one of the five is missing, naming each one's flag and any placeholder word it was given. They are recorded as you state them, and only the harness and the model are checked against the sessions: where transcripts are required, an entry received from 20 November 2026 (00:00 UTC) is rejected when its top-level sessions each record a harness, or a model, and none of them is the one it declares, and bundle refuses such a flag. A session file you export yourself must name its harness, in the file or with --harness: where transcripts are required, an entry whose self-exported session names none is rejected."
+      }
+    ],
+    "enforced": true,
+    "gaps": []
+  }
+}

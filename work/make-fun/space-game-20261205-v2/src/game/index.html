@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlight Prospector — a space exploration game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-root">
+  <canvas id="space-canvas" width="1280" height="800"></canvas>
+
+  <header id="top-bar">
+    <div class="brand">✦ STARLIGHT <span>PROSPECTOR</span></div>
+    <div class="meter" id="fuel-meter" title="Fuel — thrust burns it, refuel at the Orbital Dock">
+      <label>FUEL</label>
+      <div class="bar"><div id="fuel-fill"></div></div>
+      <b id="fuel-num">100</b>
+    </div>
+    <div class="stat" title="Ore — land on a planet to mine it, sell it at the Dock">
+      <label>ORE</label><b id="ore-num">0</b><span class="unit">t</span>
+    </div>
+    <div class="stat" title="Credits — sell ore at the Orbital Dock">
+      <label>CREDITS</label><b id="credits-num">0</b><span class="unit">cr</span>
+    </div>
+    <div class="charter" title="Charter progress — earn 150 credits before the clock runs out">
+      <label>CHARTER <b id="charter-num">0/150</b></label>
+      <div class="bar"><div id="charter-fill"></div></div>
+      <b id="charter-pct">0%</b>
+    </div>
+    <div class="stat" title="Mission clock — reach 150 credits before it runs out">
+      <label>TIME</label><b id="time-num">12:00</b>
+    </div>
+    <div class="stat" title="Planets charted so far">
+      <label>CHARTED</label><b id="charted-num">0/6</b>
+    </div>
+    <div class="stat" id="upgrades-stat" title="Upgrades fitted at the Orbital Dock">
+      <label>SHIP</label><b id="upgrades-num">—</b>
+    </div>
+    <button id="mute-btn" title="Toggle sound and music">♪</button>
+    <button id="pause-btn" title="Pause (P)">II</button>
+  </header>
+
+  <aside id="log-panel">
+    <h2>EXPEDITION LOG</h2>
+    <ol id="log-list"></ol>
+  </aside>
+
+  <aside id="objective-panel">
+    <h2>CHARTER — 150 cr</h2>
+    <p id="objective-text">Scan worlds to reveal their riches, land to mine ore, sell at the Orbital Dock. The farther the world, the richer the ground — and the hungrier its hazard.</p>
+    <p id="target-text">Nearest uncharted world: <b id="target-name">—</b></p>
+    <p id="hazard-text">Nearest hazard: <b id="hazard-name">—</b></p>
+  </aside>
+
+  <div id="hint-bar">WASD / arrows to thrust — fly to a world, then SPACE to scan it.</div>
+
+  <div id="discovery-banner" class="hidden">
+    <div id="discovery-title"></div>
+    <div id="discovery-sub"></div>
+  </div>
+
+  <div id="toast"></div>
+
+  <div id="dock-panel" class="hidden">
+    <div id="dock-card">
+      <h2>⚓ ORBITAL DOCK — TRADE &amp; OUTFIT</h2>
+      <p class="dock-sub">Sell ore, refuel, and fit upgrades. Every credit counts toward the 150 cr charter.</p>
+      <div class="dock-row">
+        <div class="dock-info"><b id="dock-ore">0t ore in hold</b><span id="dock-ore-value">worth 0 cr</span></div>
+        <button id="sell-btn">SELL ORE</button>
+      </div>
+      <div class="dock-row">
+        <div class="dock-info"><b id="dock-fuel">Tank 100 / 100</b><span>10 cr per 25 fuel</span></div>
+        <button id="fuel25-btn">+25 FUEL · 10 cr</button>
+        <button id="fuel-full-btn">FILL TANK</button>
+      </div>
+      <h3>SHIP UPGRADES</h3>
+      <div class="upgrade-grid">
+        <div class="upgrade" id="up-tank">
+          <b>⛽ TANK Mk II</b><span>+50 max fuel — fly farther per fill</span>
+          <button data-upgrade="tank">BUY · 40 cr</button>
+        </div>
+        <div class="upgrade" id="up-scanner">
+          <b>◉ SCANNER Mk II</b><span>Scan range +60%, scans cost 2 fuel</span>
+          <button data-upgrade="scanner">BUY · 35 cr</button>
+        </div>
+        <div class="upgrade" id="up-engine">
+          <b>🚀 ION ENGINE</b><span>Thrust +35%, top speed +25%</span>
+          <button data-upgrade="engine">BUY · 45 cr</button>
+        </div>
+      </div>
+      <button id="leave-dock-btn">LEAVE DOCK (E)</button>
+    </div>
+  </div>
+
+  <div id="intro-screen">
+    <div id="intro-card">
+      <h2>✦ STARLIGHT PROSPECTOR ✦</h2>
+      <p class="intro-tag">A space exploration game in the Helios Reach</p>
+      <p>Your charter: earn <b>150 credits</b> in 12 minutes. Scan six strange worlds,
+      mine their ore, dodge their hazards, and sell at the Orbital Dock. Far worlds pay
+      more — and bite harder. Fit upgrades at the Dock to reach them.</p>
+      <p class="intro-keys"><b>WASD / ←↑↓→</b> thrust &nbsp;·&nbsp; <b>SPACE</b> scan &nbsp;·&nbsp;
+      <b>E</b> land / dock &nbsp;·&nbsp; <b>M</b> star map &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp;
+      click a world to set course</p>
+      <button id="begin-btn">BEGIN EXPEDITION</button>
+    </div>
+  </div>
+
+  <div id="pause-screen" class="hidden">
+    <div id="pause-card"><h2>PAUSED</h2><p>Press P or click below to keep flying.</p>
+    <button id="resume-btn">RESUME</button></div>
+  </div>
+
+  <footer id="controls-bar">
+    <span class="keys"><b>W A S D</b> / <b>←↑↓→</b> thrust &nbsp;·&nbsp; <b>SPACE</b> scan &nbsp;·&nbsp; <b>E</b> land / dock &nbsp;·&nbsp; <b>M</b> system map &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>click a world</b> to set course</span>
+    <span class="buttons">
+      <button id="scan-btn">◉ SCAN</button>
+      <button id="dock-btn">⚓ LAND / DOCK</button>
+      <button id="map-btn">🗺 MAP</button>
+    </span>
+  </footer>
+
+  <div id="end-screen" class="hidden">
+    <div id="end-card">
+      <h2 id="end-title"></h2>
+      <p id="end-body"></p>
+      <p id="end-stats"></p>
+      <button id="restart-btn">FLY AGAIN</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

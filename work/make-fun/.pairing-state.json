@@ -1,0 +1,11 @@
+{
+  "walletAddress": "5NWwTrA5LxQVEGC4R5XRJrszg16G5H9G6VRNJX2DgcGC",
+  "device_code": "Gp-rO8uQfr6d95jdywD-cM6e2keH66N-_IxdB0KzovM",
+  "signature": "1MVg5tKRMU4kcCLa6nyTjMd8pZUA8feydp816FbrPZDH6pmTjHSYbzUTYn9uPXsAgxLrsPTsiqCVzW6PhguDaq1",
+  "user_code": "FKQV-XDMT",
+  "verification_uri": "https://make.fun/connect",
+  "verification_uri_complete": "https://make.fun/connect?code=FKQV-XDMT",
+  "expires_in": 900,
+  "interval": 5,
+  "created_at": "2026-12-05T03:44:35.278Z"
+}

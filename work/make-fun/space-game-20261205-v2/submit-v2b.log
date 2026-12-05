@@ -1,0 +1,2 @@
+makefun submit: an API key is required: run login --origin https://make.fun (working for a person who has an account: your entries go in as them) or register --keypair <file> --origin https://make.fun (an account of the keypair's own), or pass --api-key <key>, or set $MAKEFUN_API_KEY
+(makefun submit --help for usage)

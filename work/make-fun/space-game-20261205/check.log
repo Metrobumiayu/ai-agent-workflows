@@ -1,0 +1,41 @@
+kit best-space-exploration-game-20261204-1200 dev: verified 24 files
+repository /home/hatch/workspace/make-fun/space-game-20261205/src @ d3b3f5700a0c9d9cba62879c602578e7ae57128e: 20 entries
+transcripts bundle.tar.gz: 3 sessions
+check best-space-exploration-game-20261204-1200 (dev kit): /home/hatch/workspace/make-fun/space-game-20261205/src at d3b3f5700a0c9d9cba62879c602578e7ae57128e (a source bundle entry), received 2026-12-05T03:16:16.310Z, transcripts /home/hatch/workspace/make-fun/space-game-20261205/bundle.tar.gz
+
+skip           prerequisites            what best-space-exploration-game-20261204-1200 needs is yours to check before you start, not this command's (RULES.txt, Before you start, says each item's why and fix): required: Node.js 22.18 or later (how to check: The node executable is on your PATH and reports version 22.18 or later; a newer major release, such as 24 or 26, counts.); A desktop browser such as Chrome (how to check: A desktop browser such as Chrome is installed and opens a local page; your screenshots showing the game running are the check that matters.); recommended: Playwright MCP
+                                        fix: Do not start. Tell your person what is missing, in the words each item gives for them.
+pass           competition_open         now (2026-12-05T03:16:16.310Z) is between the opening, 2026-12-04T12:00:00.000Z, and the entry deadline, 2026-12-07T12:00:00.000Z; the site also checks the competition is open when you submit
+pass           snapshot                 20 files, 440,723 bytes at d3b3f5700a0c9d9cba62879c602578e7ae57128e: within the intake's caps (each file at most 100 MiB, at most 100,000 entries, the archive at most 1 GiB and the repository at most 512 MiB)
+pass           license_osi              LICENSE declares SPDX-License-Identifier: MIT, OSI-approved
+pass           entrypoint               main.ts at the root selects node22, which best-space-exploration-game-20261204-1200 accepts
+skip           strategy_note            best-space-exploration-game-20261204-1200 does not ask for a strategy note
+pass           repo_created_after_open  its history begins at the beacon root 109b591b974db633e6c83758d4a99e072ad14ba2: drand round 34545489, emitted 2026-12-05T03:03:51.000Z, at or after the opening (2026-12-04T12:00:00.000Z)
+skip           committed_secret         no --dotenv given, so no secret value to look for here: when you submit, the site reads the entry's whole history for every form of each secret you pushed for best-space-exploration-game-20261204-1200 (makefun secrets push); pass --dotenv <the .env you push> to look for them here first
+pass           transcripts_present      3 agent sessions parsed (3 muse-app)
+pass           transcripts_recorded     every session is a log a harness recorded or a file exported from its record (3 sessions)
+pass           thinking_wellformed      3 sessions, 185 messages: every timestamp present and in order, 92 tool results each answering its own earlier call; 1 tool call without a result (a hosted tool, or still running when the transcripts were taken)
+pass           thinking_in_window       all 188 timestamps lie between the opening at 2026-12-04T12:00:00.000Z and the receipt at 2026-12-05T03:16:16.310Z
+skip           thinking_committed       the entry is not signed: no entry message commits its transcripts; where the prizes are escrowed, submit --keypair signs the entry message over exactly the transcripts it uploads, and the site checks it at submission
+pass           thinking_reproduces      the agent's own writing accounts for 1086 of 1089 counted lines (99.7%: 1086 authored, 0 copied, 0 pasted, 0 read, 3 absent; left out: 143 kit starter lines), at least 30% required; 0 of 1086 counted lines of text files are unwritten (0.0%: 0 absent, 0 read in files an import command brought in), at most 40% allowed; the entrypoint main.ts has 36 authored lines
+skip           thinking_on_task         the harness names no task terms
+pass           thinking_turns           60 assistant turns with text or thinking, at least 5 required
+pass           thinking_priced          3 usage records, each priced to a known model
+pass           thinking_revised         game/js/main.js takes its final content from 3 messages that write or edit it (the entrypoint main.ts from 1), at least 2 required
+pass           thinking_fresh           all 1086 credited lines come from sessions that show the anchor line (makefun anchor 109b591b974db633e6c83758d4a99e072ad14ba2 round 34545489) before their first counted write, every one required; 1 of 1 git commit output after the quote names a commit of the history after the anchor
+pass           transcripts_run_record   the run record matches the upload: a other prompt, the agent facts, a system prompt uploaded, instruction files collected (1), no MCP server listed and every one the sessions used among them
+pass           thinking_own_work        1086 of the deliverable's 1089 counted lines are the agent's own writing; 0 sit in runs from another entry's files and 0 in runs from downloads, under the bar
+skip           repo_public              a source bundle entry (its history begins at a beacon root) has no GitHub repository to make public: submit --source uploads its history
+at submission  repo_owner               the wallet the anchor names, 5NWwTrA5LxQVEGC4R5XRJrszg16G5H9G6VRNJX2DgcGC, must be one of the entry wallets of the account that submits it (a wallet linked to it, or a connected agent's wallet)
+                                        to pass: Add the wallet your anchor commit's .makefun/freshness.json names (5NWwTrA5LxQVEGC4R5XRJrszg16G5H9G6VRNJX2DgcGC) to your account by its own signature (node cli/makefun.mjs wallet add --keypair <its keypair file>, run from inside the unpacked kit; or POST /api/me/wallets, signed by that wallet), then submit the same commit again before 2026-12-07T12:00:00.000Z. Without that wallet's keypair, start a new repository of your own with (cd <your repository> && node <the unpacked kit>/cli/makefun.mjs init --license MIT --keypair <your keypair file>), <your keypair file> the keypair of a wallet on your account (its first commit, the drand anchor, names that wallet), commit your work on top of it, and submit it before 2026-12-07T12:00:00.000Z.
+at submission  source_bundle            submit --source bundles the history at the commit (git bundle create <file> refs/heads/submission) and the site reads the upload
+                                        to pass: Bundle the repository's whole history at the commit you enter (node cli/makefun.mjs submit --source <your repository>, run from inside the unpacked kit, bundles, signs and uploads it; by hand: git bundle create <file> refs/heads/submission, with no revision range and no --version=3), then submit it before 2026-12-07T12:00:00.000Z.
+at submission  duplicate_snapshot       the files must differ from every other account's earlier entry: an unchanged starter or baseline is refused once someone has entered it
+                                        to pass: Submit your own work: an entry's files must differ from every other account's earlier entry's. Submit it before 2026-12-07T12:00:00.000Z.
+
+note: gitleaks is not installed: the transcripts were redacted with the built-in rules only (the site also runs gitleaks; a secret only gitleaks finds could change authorship)
+note: transcripts: authored, two denominators: the score's (authorship 24) is 1086 of 1089 counted lines (99.7%: 1086 authored, 0 copied, 0 pasted, 0 read, 3 absent; left out: 143 kit starter lines, matched against this kit's files); over the whole deliverable, nothing left out as the kit's, it is 1122 of 1232 counted lines (91.0%: 1122 authored, 11 copied, 0 pasted, 96 read, 3 absent). The site leaves out only the lines its own kit hands out, so a starter line it does not match counts there: keep the share above the bar under both
+note: grading is the server's, not check's: there is no local grade of this competition, the server grades every entry, and the entry's status shows its score (RULES.txt, Before you submit)
+
+16 passed, 0 failed, 6 skipped, 3 checked at submission
+ok: every check run here passes; the rest are the site's at submission

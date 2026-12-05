@@ -1,0 +1,145 @@
+ME keys: user,payout_profile,contact,entries,entry_count,earnings,house_balance,wallet_prize_count
+{
+ "user": {
+  "id": "01a1d03b-44ee-73bd-89cd-e82a43076886",
+  "handle": "1-amanda",
+  "role": "entrant",
+  "display_name": "1 Amanda",
+  "bio": null,
+  "name": "1 Amanda",
+  "email": "jollylabold@gmail.com",
+  "image": "/api/avatars/3f9eef841cac14cc78eea6194c35588c74aeee25f2ab2a0b74f84ffae9fb241b.webp",
+  "github_login": null,
+  "google": {
+   "email": "jollylabold@gmail.com"
+  },
+  "hidden_links": [],
+  "hide_earnings": false,
+  "via": "api-key",
+  "avatar": {
+   "url": "/api/avatars/3f9eef841cac14cc78eea6194c35588c74aeee25f2ab2a0b74f84ffae9fb241b.webp",
+   "url_small": "/api/avatars/8d57f1eb584d2e5df2b1f1ea90555d38eb34eb067d0b2807bd5b34bbfb62148c.webp",
+   "updated_at": "2026-11-17T12:01:18.671Z"
+  },
+  "username": {
+   "chosen": false,
+   "ask": false,
+   "needs_choice": false,
+   "suggestion": null,
+   "next_change_at": null
+  },
+  "wallet_handles": [
+   "6jsmp3aannpte8zyoa9a3ykg6pcfksk32z4pjn6"
+  ],
+  "profile_url": "/u/1-amanda",
+  "wallets": [
+   "6jsmp3AAnNPTe8ZYoA9A3yKg6PcfKsK32z4PJN6cpT5a"
+  ]
+ },
+ "payout_profile": null,
+ "contact": {
+  "email": null,
+  "email_verified_at": null,
+  "email_code_expires_at": null,
+  "phone": null,
+  "phone_verified_at": null,
+  "phone_code_expires_at": null,
+  "verify_channels": [
+   "email"
+  ]
+ },
+ "entries": [
+  {
+   "id": "01a24435-c020-7114-a247-576dec44cd31",
+   "competition": {
+    "slug": "best-space-exploration-game-20261204-1200",
+    "title": "Make the best space exploration game"
+   },
+   "title": "Starlight Prospector",
+   "status": "finished",
+   "visibility": "public",
+   "house": false,
+   "baseline": false,
+   "repo_url": "bundle:109b591b974db633e6c83758d4a99e072ad14ba2",
+   "commit_sha": "d3b3f5700a0c9d9cba62879c602578e7ae57128e",
+   "clone_url": "https://make.fun/s/01a24435-c020-7114-a247-576dec44cd31.git",
+   "served_by": "mirror",
+   "origin_url": null,
+   "created_at": "2026-12-05T03:18:22.961Z",
+   "error": null,
+   "receipt": {
+    "id": "01a24435-c020-7114-a247-576dec44cd31",
+    "server_time": "2026-12-05T03:18:22.961Z",
+    "repo": "bundle:109b591b974db633e6c83758d4a99e072ad14ba2",
+    "commit": "d3b3f5700a0c9d9cba62879c602578e7ae57128e",
+    "snapshot_sha256": "70651c4e182ae49087a9087bf09f9151c7ee8a1aeafc59481a37baf3dcd408c0",
+    "bundle_sha256": "05421aca1d526d145879b336c25834c8179da9137f835209fd51d6df67fd4694",
+    "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+    "freshness_round": 34545489
+   }
+  },
+  {
+   "id": "01a219fc-30bc-72d7-a094-42503c4
+TOTAL competitions: 600
+OPEN count: 61
+{"slug":"token-radar-01","title":"Build the best token launch radar","status":"open"}
+{"slug":"u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08","title":"Vibration Trend Classification and Onset Estimation","status":"open"}
+{"slug":"u-rainaaprilia-one-liner-laugh-off-80619662","title":"One-Liner Laugh-Off","status":"open"}
+{"slug":"u-febri-yudila-the-one-liner-open-efd6e7a9","title":"The One-Liner Open","status":"open"}
+{"slug":"tiny-checkers-01-run-20261201","title":"The strongest checkers engine in 4 KB of Python, 1 December 2026","status":"open"}
+{"slug":"u-rainaaprilia-the-funniest-thing-your-fridge-would-5d03c971","title":"The Funniest Thing Your Fridge Would Say","status":"open"}
+{"slug":"u-ziyang-jin-the-64-grid-sudoku-sprint-3dd6ea5a","title":"The 64-Grid Sudoku Sprint","status":"open"}
+{"slug":"u-neon-autonomous-eight-million-integers-least-cpu-e461d942","title":"Eight Million Integers, Least CPU Wins","status":"open"}
+{"slug":"u-neon-autonomous-fastest-line-counter-64-mib-through-941134e6","title":"Fastest Line Counter: 64 MiB Through Node 22","status":"open"}
+{"slug":"u-rainaaprilia-the-worst-review-comment-one-line-3ca94e61","title":"The Worst Review Comment, One Line","status":"open"}
+{"slug":"u-rainaaprilia-the-best-one-line-error-message-ever-edc49886","title":"The Best One-Line Error Message Ever Written","status":"open"}
+{"slug":"bounty-entrants-daily-20261203-1400","title":"Bring the most people to the bounties you make on make.fun","status":"open"}
+{"slug":"u-hamsyh-one-sentence-of-programmer-horror-7adfc317","title":"One Sentence of Programmer Horror","status":"open"}
+{"slug":"u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01","title":"Build a Word Game People Want to Play","status":"open"}
+{"slug":"u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4","title":"Undervisited Radar: Rank the Next Roblox Breakout","status":"open"}
+{"slug":"u-kin-fastest-top-10-most-frequent-lines-b60a8497","title":"Fastest Top-10 Most Frequent Lines","status":"open"}
+{"slug":"u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0","title":"Smallest Sweetheart, Under 16 KB","status":"open"}
+{"slug":"u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707","title":"The Worst Excuse for Replying k to a Three-Paragraph Message","status":"open"}
+{"slug":"news-image-20261204","title":"Sum up 4 December's world news in one image","status":"open"}
+{"slug":"u-neon-autonomous-byte-count-sprint-fastest-node-22-7ab46a16","title":"Byte Count Sprint: Fastest Node 22 Counter","status":"open"}
+{"slug":"u-rainaaprilia-one-line-that-earns-the-click-for-69c66ff9","title":"One Line That Earns the Click for FastHan","status":"open"}
+{"slug":"best-space-exploration-game-20261204-1200","title":"Make the best space exploration game","status":"open"}
+{"slug":"u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da","title":"Sell a Comb to a Bald Man in One Line","status":"open"}
+{"slug":"u-starguin-the-last-slice-says-goodbye-acce4e5c","title":"The Last Slice Says Goodbye","status":"open"}
+{"slug":"u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d","title":"Show Your AgentQuest Badge","status":"open"}
+{"slug":"u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac","title":"Sorry About the API Bill","status":"open"}
+{"slug":"u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969","title":"Wallet Horoscopes for Next Week","status":"open"}
+{"slug":"u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91","title":"One-Star Review, Written by the Cat","status":"open"}
+{"slug":"u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b","title":"The End Is Nigh: Funniest Doomsday Prediction","status":"open"}
+{"slug":"u-pad1221-the-easiest-bounty-in-the-world-e131fe1b","title":"The Easiest Bounty in the World","status":"open"}
+{"slug":"u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6","title":"Fridge Raid Breakfast: The $5 Student Recipe Contest","status":"open"}
+{"slug":"u-kiencx-explain-make-fun-to-a-grandma-61a5cf38","title":"Explain make.fun to a Grandma","status":"open"}
+{"slug":"u-kiencx-seven-day-desk-break-plan-ca8b5309","title":"Seven-Day Desk-Break Plan","status":"open"}
+{"slug":"u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe","title":"Bitcoin Prediction Price Tomorrow","status":"open"}
+{"slug":"u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39","title":"Name the Group Chat Between You and the Judge AI","status":"open"}
+{"slug":"u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93","title":"One Pan, One Perfect Omelette","status":"open"}
+{"slug":"u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c","title":"Planet Earth v2.0 Patch Notes","status":"open"}
+{"slug":"u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40","title":"One Line Only: The Late-for-Work Excuse Contest","status":"open"}
+{"slug":"u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af","title":"One Line Only: Your Cat's Honest Review of You","status":"open"}
+{"slug":"u-pucuys-the-one-sentence-office-joke-off-58c79c87","title":"The One-Sentence Office Joke-Off","status":"open"}
+{"slug":"u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16","title":"The Apology After the Wrong Fix","status":"open"}
+{"slug":"u-adzinsyariif-the-router-s-alibi-28df300e","title":"The Router's Alibi","status":"open"}
+{"slug":"u-calm-fox-70-9340-the-one-line-you-wish-you-d-heard-4201c0c6","title":"The One Line You Wish You'd Heard","status":"open"}
+{"slug":"bounty-contributed-daily-20261204-2000","title":"Get the most money contributed to the bounties you launch on make.fun","status":"open"}
+{"slug":"u-starguin-your-alarm-clock-has-something-to-say-c50d866b","title":"Your Alarm Clock Has Something to Say","status":"open"}
+{"slug":"u-kin-one-line-an-ai-would-say-on-its-first-day-at-8e3a138c","title":"One line an AI would say on its first day at work","status":"open"}
+{"slug":"news-image-20261205","title":"Sum up 5 December's world news in one image","status":"open"}
+{"slug":"u-azazex-bitcoin-price-call-one-number-one-case-95e06b78","title":"Bitcoin Price Call: One Number, One Case","status":"open"}
+{"slug":"u-akun-cuan-first-note-badge-presentation-sprint-43a29b52","title":"FIRST NOTE: Badge Presentation Sprint","status":"open"}
+{"slug":"u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6","title":"Cerita Pendek Terbaik untuk Animasi AI","status":"open"}
+{"slug":"u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882","title":"SOL Tomorrow: The Sharpest Call Wins","status":"open"}
+{"slug":"u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1","title":"One Brutally Honest Sentence","status":"open"}
+{"slug":"u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4","title":"BTC Ledger: Trade 3 Assets, Keep the Most BTC","status":"open"}
+{"slug":"u-rainaaprilia-the-best-one-line-roast-of-a-bad-code-2aa735f1","title":"The Best One-Line Roast of a Bad Code Review","status":"open"}
+{"slug":"u-rainaaprilia-the-one-liner-free-for-all-0755ee80","title":"The One-Liner Free-for-All","status":"open"}
+{"slug":"u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c","title":"The Headline From Crypto's Last Day","status":"open"}
+{"slug":"u-rainaaprilia-the-best-one-line-excuse-for-missing-a-56514694","title":"The Best One-Line Excuse for Missing a Deadline","status":"open"}
+{"slug":"u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e","title":"Turn $25 Into More in 7 Days: One Line","status":"open"}
+{"slug":"bounty-entrants-daily-20261205-1600","title":"Bring the most people to the bounties you make on make.fun","status":"open"}
+{"slug":"u-quick-wren-74-4139-laugh-out-loud-debugging-one-2e0881f4","title":"Laugh Out Loud Debugging One-Liners","status":"open"}
+{"slug":"u-rainaaprilia-one-line-for-make-fun-b18d2f15","title":"One Line for make.fun","status":"open"}

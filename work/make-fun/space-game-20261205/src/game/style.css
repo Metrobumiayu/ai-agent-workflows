@@ -1,0 +1,91 @@
+/* Starlight Prospector — interface styling. Deep-space navy, amber accents, mono readouts. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #04060f; }
+body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; color: #dfe8ff; }
+#game-root { position: relative; width: 100vw; height: 100vh; }
+#space-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+#top-bar {
+  position: absolute; top: 0; left: 0; right: 0; height: 56px;
+  display: flex; align-items: center; gap: 18px; padding: 0 16px;
+  background: linear-gradient(180deg, rgba(6, 12, 32, .92), rgba(6, 12, 32, .72) 78%, transparent);
+  border-bottom: 1px solid rgba(120, 170, 255, .18);
+  z-index: 5;
+}
+.brand { font-weight: 800; letter-spacing: 2px; font-size: 17px; color: #ffd27a; white-space: nowrap; }
+.brand span { color: #9ec2ff; }
+.meter { display: flex; align-items: center; gap: 8px; }
+.meter label, .stat label { font-size: 10px; letter-spacing: 2px; color: #8fa8d8; }
+.meter .bar { width: 150px; height: 12px; border: 1px solid #4a6aa8; border-radius: 6px; background: #0a1430; overflow: hidden; }
+#fuel-fill { height: 100%; width: 100%; background: linear-gradient(90deg, #ffb347, #ffd27a); transition: width .2s; }
+#fuel-fill.low { background: linear-gradient(90deg, #ff5a4e, #ff9a4e); }
+.stat { display: flex; align-items: baseline; gap: 6px; }
+.stat b, .meter b { font-family: Consolas, "SF Mono", monospace; font-size: 18px; color: #fff; }
+.stat .unit { font-size: 11px; color: #8fa8d8; }
+#mute-btn { margin-left: auto; background: #12204a; color: #cfe0ff; border: 1px solid #3a5a9a; border-radius: 6px; width: 34px; height: 30px; cursor: pointer; font-size: 15px; }
+#mute-btn:hover { background: #1c3268; }
+
+#log-panel {
+  position: absolute; left: 14px; top: 70px; width: 300px; max-height: 46vh;
+  background: rgba(5, 10, 26, .82); border: 1px solid rgba(120, 170, 255, .25);
+  border-radius: 10px; padding: 10px 12px; z-index: 5; overflow: hidden;
+}
+#log-panel h2, #objective-panel h2 { font-size: 11px; letter-spacing: 3px; color: #ffd27a; margin-bottom: 8px; }
+#log-list { list-style: none; overflow-y: auto; max-height: calc(46vh - 34px); font-size: 12.5px; line-height: 1.45; }
+#log-list li { padding: 4px 0 4px 14px; border-bottom: 1px dashed rgba(140, 175, 255, .14); position: relative; color: #c9d8f8; }
+#log-list li::before { content: "▸"; position: absolute; left: 0; color: #6fa8ff; }
+#log-list li.good { color: #b8f5c8; }
+#log-list li.good::before { color: #5fe08a; content: "✦"; }
+#log-list li.warn { color: #ffd9a0; }
+#log-list li.warn::before { color: #ffb347; content: "⚠"; }
+#log-list li .t { color: #6f87b8; font-family: Consolas, monospace; font-size: 11px; margin-right: 6px; }
+
+#objective-panel {
+  position: absolute; right: 14px; top: 70px; width: 280px;
+  background: rgba(5, 10, 26, .82); border: 1px solid rgba(255, 210, 122, .30);
+  border-radius: 10px; padding: 10px 12px; z-index: 5; font-size: 12.5px; line-height: 1.5;
+}
+#objective-panel b { color: #ffd27a; }
+#target-text { margin-top: 8px; border-top: 1px dashed rgba(255, 210, 122, .25); padding-top: 8px; }
+
+#discovery-banner {
+  position: absolute; top: 76px; left: 50%; transform: translateX(-50%);
+  text-align: center; z-index: 8; pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(26, 48, 100, .97), rgba(8, 14, 36, .95));
+  border: 1px solid #ffd27a; border-radius: 12px; padding: 12px 34px;
+  box-shadow: 0 0 34px rgba(255, 210, 122, .45);
+  animation: banner-in .45s ease-out;
+}
+#discovery-title { font-size: 22px; font-weight: 800; letter-spacing: 2px; color: #ffd27a; text-shadow: 0 2px 8px rgba(0,0,0,.8); }
+#discovery-sub { font-size: 13.5px; color: #e8f0ff; margin-top: 4px; }
+@keyframes banner-in { from { transform: translateX(-50%) translateY(-12px) scale(.94); } to { transform: translateX(-50%) translateY(0) scale(1); } }
+.hidden { display: none !important; }
+
+#toast {
+  position: absolute; bottom: 64px; left: 50%; transform: translateX(-50%);
+  background: rgba(5, 10, 26, .9); border: 1px solid rgba(120, 170, 255, .35);
+  color: #dfe8ff; border-radius: 8px; padding: 8px 16px; font-size: 13px; z-index: 7;
+  opacity: 0; transition: opacity .25s; pointer-events: none; white-space: nowrap;
+}
+#toast.show { opacity: 1; }
+
+#controls-bar {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 52px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 16px;
+  background: linear-gradient(0deg, rgba(6, 12, 32, .94), rgba(6, 12, 32, .55) 80%, transparent);
+  z-index: 5; font-size: 12.5px; color: #a9bde8;
+}
+#controls-bar .keys b { color: #fff; }
+#controls-bar .buttons { display: flex; gap: 8px; }
+#controls-bar button {
+  background: #13224e; color: #eaf1ff; border: 1px solid #4a6aa8; border-radius: 8px;
+  padding: 8px 14px; font-size: 12.5px; font-weight: 700; letter-spacing: 1px; cursor: pointer;
+}
+#controls-bar button:hover { background: #1e3468; border-color: #ffd27a; }
+#controls-bar button:disabled { opacity: .45; cursor: default; }
+
+#end-screen { position: absolute; inset: 0; background: rgba(3, 5, 14, .72); z-index: 20; display: flex; align-items: center; justify-content: center; }
+#end-card { background: #0a1330; border: 1px solid #ffd27a; border-radius: 14px; padding: 30px 40px; text-align: center; max-width: 520px; box-shadow: 0 0 60px rgba(255, 210, 122, .25); }
+#end-card h2 { color: #ffd27a; letter-spacing: 3px; font-size: 26px; margin-bottom: 10px; }
+#end-card p { line-height: 1.55; font-size: 14.5px; margin-bottom: 10px; }
+#end-card button { margin-top: 8px; background: #ffd27a; color: #1a1206; border: none; border-radius: 8px; padding: 12px 26px; font-size: 15px; font-weight: 800; letter-spacing: 1px; cursor: pointer; }

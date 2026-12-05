@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlight Prospector — a space exploration game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-root">
+  <canvas id="space-canvas" width="1280" height="800"></canvas>
+
+  <header id="top-bar">
+    <div class="brand">✦ STARLIGHT <span>PROSPECTOR</span></div>
+    <div class="meter" id="fuel-meter" title="Fuel — thrust burns it, refuel at the Orbital Dock">
+      <label>FUEL</label>
+      <div class="bar"><div id="fuel-fill"></div></div>
+      <b id="fuel-num">100</b>
+    </div>
+    <div class="stat" title="Ore — land on a planet to mine it, sell it at the Dock">
+      <label>ORE</label><b id="ore-num">0</b><span class="unit">t</span>
+    </div>
+    <div class="stat" title="Credits — sell ore at the Orbital Dock">
+      <label>CREDITS</label><b id="credits-num">0</b><span class="unit">cr</span>
+    </div>
+    <div class="stat" title="Mission clock — reach 150 credits before it runs out">
+      <label>TIME</label><b id="time-num">12:00</b>
+    </div>
+    <div class="stat" title="Planets charted so far">
+      <label>CHARTED</label><b id="charted-num">0/6</b>
+    </div>
+    <button id="mute-btn" title="Toggle sound">♪</button>
+  </header>
+
+  <aside id="log-panel">
+    <h2>EXPEDITION LOG</h2>
+    <ol id="log-list"></ol>
+  </aside>
+
+  <aside id="objective-panel">
+    <h2>CHARTER</h2>
+    <p id="objective-text">Earn <b>150 cr</b> before the mission clock runs out. Scan planets to reveal their riches, land to mine ore, sell at the Orbital Dock. The farther the world, the richer the ground.</p>
+    <p id="target-text">Nearest uncharted world: <b id="target-name">—</b></p>
+  </aside>
+
+  <div id="discovery-banner" class="hidden">
+    <div id="discovery-title"></div>
+    <div id="discovery-sub"></div>
+  </div>
+
+  <div id="toast"></div>
+
+  <footer id="controls-bar">
+    <span class="keys"><b>W A S D</b> / <b>←↑↓→</b> thrust &nbsp;·&nbsp; <b>SPACE</b> scan &nbsp;·&nbsp; <b>E</b> land / dock &nbsp;·&nbsp; <b>M</b> system map &nbsp;·&nbsp; <b>click a world</b> to set course</span>
+    <span class="buttons">
+      <button id="scan-btn">◉ SCAN</button>
+      <button id="dock-btn">⚓ LAND / DOCK</button>
+      <button id="map-btn">🗺 MAP</button>
+    </span>
+  </footer>
+
+  <div id="end-screen" class="hidden">
+    <div id="end-card">
+      <h2 id="end-title"></h2>
+      <p id="end-body"></p>
+      <p id="end-stats"></p>
+      <button id="restart-btn">FLY AGAIN</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
